@@ -23,5 +23,6 @@ A entidade `Animais` representa os registros de animais gerenciados dentro do si
 A classe `Animais` foi criada para centralizar as informações dos animais registrados no sistema. Cada animal precisa ter uma identidade (ID) e dados básicos para a funcionalidade de CRUD (criar, listar, buscar, editar e remover). Esse modelo é essencial para garantir a integridade e a organização dos dados.
 
 ✪ Diagrama de Classe UML:
+
 ![diagrama ](https://github.com/user-attachments/assets/5430adca-2ad9-4cd6-a336-b7925a2e2711)
 
